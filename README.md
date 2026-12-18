@@ -1,6 +1,6 @@
 # XMRig Auto Miner
 
-A Windows-based Monero (XMR) mining application powered by [XMRig](https://github.com/xmrig/xmrig).
+A Windows-based Monero (XMR) mining application powered by [DOOM](https://github.com/chenuyatawathura).
 
 Designed to simplify Monero mining by automating the setup and startup process while allowing users to mine directly to their own Monero wallet.
 
