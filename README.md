@@ -67,4 +67,4 @@ See the repository's LICENSE file for licensing information.
 
 ---
 
-**Powered by Mr.UND | Built for Monero Mining**
+**Powered by DOOM | Built for Monero Mining**
